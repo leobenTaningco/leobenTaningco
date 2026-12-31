@@ -20,6 +20,6 @@
 
 |  |  |
 |--------|----------|
-| ![Borzoi](https://random-dog-vercel.vercel.app/api/random-borzoi?v=1798708514) | ![Labrador](https://random-dog-vercel.vercel.app/api/random-labrador?v=1798708514) |
+| ![Borzoi](https://random-dog-vercel.vercel.app/api/random-borzoi?v=1798737718) | ![Labrador](https://random-dog-vercel.vercel.app/api/random-labrador?v=1798737718) |
 
-Last updated: 2026-12-31 17:15 PHT
+Last updated: 2027-01-01 01:21 PHT
